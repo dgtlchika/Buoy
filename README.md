@@ -1,4 +1,5 @@
 # Buoy (maintenance fork)
+日本語版: [README.ja.md](README.ja.md)
 
 > **Fork notice:** This repository is a maintenance fork of [tytydraco/Buoy](https://github.com/tytydraco/Buoy).
 > Upstream development stopped after 2022-07-30, and the project no longer built with current toolchains
