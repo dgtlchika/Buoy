@@ -1,3 +1,24 @@
+# Buoy (maintenance fork)
+
+> **Fork notice:** This repository is a maintenance fork of [tytydraco/Buoy](https://github.com/tytydraco/Buoy).
+> Upstream development stopped after 2022-07-30, and the project no longer built with current toolchains
+> (Gradle 6.8 cannot run on JDK 17, jcenter() is shut down, targetSdk was stuck at Android 11).
+> This fork keeps the app buildable and usable on current Android versions.
+> All credit for the original app goes to the upstream author; the original README follows below, unchanged.
+> Changes here are limited to maintenance so they can be merged back if upstream resumes development.
+
+## Maintenance changes in this fork
+
+- Gradle 6.8.2 → 8.7, Android Gradle Plugin 7.0.0-alpha12 → 8.5.2, Kotlin 1.4.30 → 1.9.24 (builds on JDK 17)
+- compileSdk / targetSdk 30 → 34 (Android 14); added AGP 8 `namespace`, removed manifest `package` attribute
+- Removed the shut-down `jcenter()` repository and the no-longer-needed Jetifier flag
+- Updated dependencies: AndroidX core/appcompat/preference, Material, lifecycle, coroutines, oss-licenses
+- Fixed the compile errors those updates surfaced (nullable `SharedPreferences` in preference-ktx 1.2.1, AGP 8 `buildConfig` opt-in)
+- versionName 1.0.4 → 1.0.5 (versionCode 5 → 6)
+- Verified on 2026-11-29: `assembleDebug` and `testDebugUnitTest` pass; the built APK reports `targetSdkVersion:'34'`
+
+---
+
 # Buoy
 An extension to the built in Android Battery Saver
 
